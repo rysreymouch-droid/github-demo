@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Rivera — Front-End Developer</title>
+  <meta name="description" content="Portfolio of Alex Rivera, a front-end developer crafting modern, accessible web experiences." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a href="#home" class="logo">alex<span>.dev</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Hi, I'm</p>
+        <h1 class="hero-title">Alex Rivera</h1>
+        <p class="hero-role">Front-End Developer &amp; UI Designer</p>
+        <p class="hero-text">
+          I build fast, accessible, and delightful interfaces — turning complex
+          ideas into clean digital experiences that people love to use.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+        </div>
+        <div class="hero-socials">
+          <a href="#" aria-label="GitHub">GitHub</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#" aria-label="Dribbble">Dribbble</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="blob"></div>
+        <div class="card glass">
+          <div class="card-dots"><i></i><i></i><i></i></div>
+          <pre><code>&lt;div class="magic"&gt;
+  <span class="c-tag">Hello, world!</span>
+&lt;/div&gt;</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-head">
+        <span class="section-index">01</span>
+        <h2>About Me</h2>
+      </div>
+      <div class="about-grid">
+        <p class="about-lead">
+          I'm a front-end developer based in Lisbon with 6+ years of experience
+          shipping products for startups and global brands.
+        </p>
+        <p class="about-body">
+          I specialize in building design systems and performant web apps with
+          modern JavaScript, TypeScript, and CSS. I care deeply about
+          accessibility, motion, and the small details that make an interface
+          feel alive. When I'm not coding, you'll find me sketching, running
+          trails, or experimenting with generative art.
+        </p>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-head">
+        <span class="section-index">02</span>
+        <h2>Skills &amp; Tools</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card">
+          <h3>Languages</h3>
+          <ul>
+            <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>TypeScript</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>Frameworks</h3>
+          <ul>
+            <li>React</li><li>Next.js</li><li>Vue</li><li>Astro</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>Styling</h3>
+          <ul>
+            <li>Tailwind</li><li>Sass</li><li>CSS Modules</li><li>Figma</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>Tooling</h3>
+          <ul>
+            <li>Git</li><li>Vite</li><li>Playwright</li><li>Docker</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-head">
+        <span class="section-index">03</span>
+        <h2>Selected Projects</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-cover cover-1" aria-hidden="true"></div>
+          <div class="project-body">
+            <span class="project-tag">Web App</span>
+            <h3>Northwind Dashboard</h3>
+            <p>A real-time analytics dashboard with customizable widgets and dark mode.</p>
+            <div class="project-links">
+              <a href="#">Live Demo →</a>
+              <a href="#">Source</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-cover cover-2" aria-hidden="true"></div>
+          <div class="project-body">
+            <span class="project-tag">E-commerce</span>
+            <h3>Petal Store</h3>
+            <p>A headless storefront with instant search, cart, and smooth checkout flow.</p>
+            <div class="project-links">
+              <a href="#">Live Demo →</a>
+              <a href="#">Source</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-cover cover-3" aria-hidden="true"></div>
+          <div class="project-body">
+            <span class="project-tag">Design System</span>
+            <h3>Atlas UI</h3>
+            <p>An accessible component library with 60+ components and theming tokens.</p>
+            <div class="project-links">
+              <a href="#">Live Demo →</a>
+              <a href="#">Source</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container contact" id="contact">
+      <div class="contact-card">
+        <h2>Let's build something great.</h2>
+        <p>I'm currently available for freelance work and collaborations.</p>
+        <a href="mailto:hello@alexrivera.dev" class="btn btn-primary">hello@alexrivera.dev</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© 2026 Alex Rivera. Designed &amp; built with care.</p>
+    <a href="#home" class="back-top">Back to top ↑</a>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.querySelector('#nav-menu');
+    toggle.addEventListener('click', () => {
+      const open = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!open));
+      menu.classList.toggle('open', !open);
+    });
+    menu.addEventListener('click', (e) => {
+      if (e.target.tagName === 'A') {
+        menu.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  </script>
+</body>
+</html>
